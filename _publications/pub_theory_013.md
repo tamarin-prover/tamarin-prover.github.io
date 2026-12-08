@@ -1,6 +1,6 @@
 ---
 layout: publication
-tag: extensions
+tag: theory
 authors: "Cas Cremers, Charlie Jacomme, and Philip Lukert"
 title: "Subterm-based proof techniques for improving the automation and scope of security protocol analysis"
 year: 2022
